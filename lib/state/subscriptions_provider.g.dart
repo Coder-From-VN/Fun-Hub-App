@@ -38,7 +38,7 @@ final class SubscriptionTrackersProvider
 }
 
 String _$subscriptionTrackersHash() =>
-    r'3555a14ef8a42edb6937432c361a53676eeb1f8a';
+    r'9f4ff53ac950262d1456aaf34e090372cf761d7d';
 
 abstract class _$SubscriptionTrackers
     extends $AsyncNotifier<List<SubscriptionTracker>> {
